@@ -56,3 +56,32 @@ records so editing a result cannot edit the source plan by accident.
 - `python3 -B -I tests/run_tests.py` exits successfully.
 
 Then finish [MASTERY.md](MASTERY.md).
+
+<!-- mastery-kit:start -->
+## Get your automatic project grade
+
+1. [Create your own copy](https://github.com/kodenvibekenya/python-study-planner/generate) from this template.
+2. Read [MASTERY.md](MASTERY.md), then create an attempt branch:
+
+   ```sh
+   git switch -c attempt/my-project
+   ```
+
+3. Build the project and run the same check GitHub uses:
+
+   ```sh
+   python3 -B -I tests/run_tests.py
+   ```
+
+4. Commit and push the attempt branch:
+
+   ```sh
+   git add .
+   git commit -m "Complete project attempt"
+   git push -u origin attempt/my-project
+   ```
+
+GitHub Actions grades every pushed attempt automatically. **PASS — NAILED IT** means every required check passed. **REVISE — KEEP BUILDING** means the run shows what to fix before you push again. You do not need the KODE Ń VIBE owner to review or start anything; the template's `main` branch stays quiet on purpose.
+
+The [free grading guide](https://kodenvibe.tech/notes/mastery/) explains the result and its limits.
+<!-- mastery-kit:end -->

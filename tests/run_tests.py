@@ -1,4 +1,4 @@
-"""Run this repository's tests against the learner implementation."""
+"""Run the automated checks for Python Project 2 — Study Session Planner."""
 
 import sys
 from pathlib import Path
